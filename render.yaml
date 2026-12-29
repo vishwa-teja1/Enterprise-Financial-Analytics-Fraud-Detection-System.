@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: efad-platform
+    runtime: docker
+    region: oregon
+    plan: free
+    dockerfilePath: ./docker/backend.Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: efad-database
+          property: connectionString
+      - key: ML_MODEL_DIR
+        value: /ml/saved_models
+
+databases:
+  - name: efad-database
+    databaseName: efad_db
+    user: efad_user
+    region: oregon
+    plan: free

@@ -42,6 +42,16 @@ pytest
 docker compose up --build
 ```
 
+## Render Deployment
+
+The root `render.yaml` defines a single Docker web service for the frontend and API, plus a PostgreSQL database. The Docker image builds the frontend and serves it from FastAPI so the UI and API share one origin.
+
+1. Push the repository to GitHub.
+2. In Render, choose **New > Blueprint** and connect this repository's `main` branch.
+3. Review the Blueprint and choose **Deploy Blueprint**. Render generates the application secret and database connection string.
+
+The Blueprint uses Render's free plans for a demo deployment. Free instances may sleep when idle, and uploaded files/reports stored on the web service's filesystem are not persistent. Do not use it for real financial or customer data without configuring persistent storage and completing a production security review.
+
 ## Limitations & Responsible AI
 - Demonstration datasets and synthetic training data are modeled after public fraud distributions (e.g., PaySim / Kaggle Credit Card Fraud).
 - Model predictions are risk indicators for analyst review, not automated determinations of criminal activity.
