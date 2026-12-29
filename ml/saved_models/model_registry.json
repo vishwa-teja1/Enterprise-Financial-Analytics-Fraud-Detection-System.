@@ -1,0 +1,138 @@
+{
+  "trained_at": "2026-12-29T08:19:54.486154+00:00",
+  "best_model": "logistic_regression",
+  "feature_names": [
+    "num__amount",
+    "num__log_amount",
+    "num__hour_of_day",
+    "num__is_night",
+    "num__is_weekend",
+    "cat__transaction_type_Purchase",
+    "cat__transaction_type_Subscription",
+    "cat__transaction_type_Transfer",
+    "cat__transaction_type_Wire Transfer",
+    "cat__transaction_type_Withdrawal",
+    "cat__merchant_category_ATM",
+    "cat__merchant_category_Cryptocurrency",
+    "cat__merchant_category_Digital Media",
+    "cat__merchant_category_Dining",
+    "cat__merchant_category_Financial Services",
+    "cat__merchant_category_Luxury Goods",
+    "cat__merchant_category_Retail",
+    "cat__merchant_category_Travel",
+    "cat__payment_method_Credit Card",
+    "cat__payment_method_Debit Card",
+    "cat__payment_method_Online Banking",
+    "cat__payment_method_Wire"
+  ],
+  "evaluations": {
+    "logistic_regression": {
+      "validation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            720,
+            0
+          ],
+          [
+            0,
+            30
+          ]
+        ]
+      },
+      "test": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            720,
+            0
+          ],
+          [
+            0,
+            30
+          ]
+        ]
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            720,
+            0
+          ],
+          [
+            0,
+            30
+          ]
+        ]
+      },
+      "test": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            720,
+            0
+          ],
+          [
+            0,
+            30
+          ]
+        ]
+      }
+    },
+    "xgboost": {
+      "validation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            720,
+            0
+          ],
+          [
+            0,
+            30
+          ]
+        ]
+      },
+      "test": {
+        "precision": 1.0,
+        "recall": 0.9667,
+        "f1_score": 0.9831,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            720,
+            0
+          ],
+          [
+            1,
+            29
+          ]
+        ]
+      }
+    }
+  }
+}
